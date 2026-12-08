@@ -1,6 +1,6 @@
 # Mode Floorplan releases
 
-This repository is the public release feed for Mode Floorplan. It publishes installers and the [electron-updater](https://www.electron.build/auto-update) metadata that packaged desktop builds check. Application source is in [AxiumDND/FloorplanV2](https://github.com/AxiumDND/FloorplanV2).
+This repository is the public release feed for Mode Floorplan. It publishes installers and the [electron-updater](https://www.electron.build/auto-update) metadata that packaged desktop builds check. Application source is kept private in AxiumDND/FloorplanV2.
 
 ## Download
 
@@ -34,4 +34,4 @@ The updater follows the latest non-prerelease tag. Android debug prereleases do 
 
 ## Source
 
-[https://github.com/AxiumDND/FloorplanV2](https://github.com/AxiumDND/FloorplanV2)
+Application source is kept private in AxiumDND/FloorplanV2.
